@@ -1,2 +1,2 @@
 # MP_Record-Management
-modern Records Management System is built using Python (Tkinter)
+Modern Records Management System is built using Python (Tkinter)
